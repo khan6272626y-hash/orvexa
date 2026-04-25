@@ -1,0 +1,23 @@
+[
+        {
+        "image" : "https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMGRhdGElMjBjZW50ZXJ8ZW58MXx8fHwxNzc1Mjk5Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080" ,
+        "date" :"April 2 2026",
+        "time" : "5 min read",
+        "title" : "The Future of AI <br> in Software <br> Development",
+        "ReadMore" : "Read More "
+    },
+        {
+        "image" : "https://images.unsplash.com/photo-1744868562210-fffb7fa882d9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHxjbG91ZCUyMGNvbXB1dGluZyUyMGRhdGElMjBjZW50ZXJ8ZW58MXx8fHwxNzc1Mjk5Njk2fDA&ixlib=rb-4.1.0&q=80&w=1080" ,
+        "date" : "April 2 2026",
+        "time" : "5 min read",
+        "title" : " The Future of AI <br> in Software <br> Development",
+        "ReadMore" : "Read More"
+    },
+        {
+        "image" : "https://images.unsplash.com/photo-1618761714954-0b8cd0026356?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3Nzg4Nzd8MHwxfHNlYXJjaHwxfHx3ZWIlMjBkZXNpZ24lMjBpbnRlcmZhY2UlMjB1aXxlbnwxfHx8fDE3NzUzMjIzMDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+        "date" : "April 2 2026",
+        "time" : "5 min read",
+        "title" : " The Future of AI <br> in Software <br> Development",
+        "ReadMore" : "Read More"
+    }
+]

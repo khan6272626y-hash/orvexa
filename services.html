@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <header>
+        <nav id="home" class="p-4 bg-black md:flex justify-around items-center">
+
+        <div class="flex justify-between items-center">
+
+            <div
+                class="sm:text-lg md:text-xl lg:text-2xl xl:text-3xl 2xl:text-4xl text-start font-bold cursor-pointer    bg-gradient-to-r from-red-500 to-blue-500 bg-clip-text text-transparent">
+                Orvexa Technologies
+            </div>
+
+            <div class="cursor-pointer gap-1 flex flex-col md:hidden" onclick="togglemenu()">
+                <span class="w-8 h-1 bg-white"></span>
+                <span class="w-8 h-1 bg-white"></span>
+                <span class="w-8 h-1 bg-white"></span>
+            </div>
+
+        </div>
+
+        <div id="menu" class="hidden md:flex left-0 items-center space-x-10
+                flex-col md:flex-row
+                absolute md:static flex items-center w-full md:w-auto
+                bg-black md:bg-transparent
+                p-5 md:p-0
+                transition-all duration-300 ease-in-out
+                opacity-0 scale-95 md:opacity-100 md:scale-100 m:3">
+
+
+            <ul class="flex flex-col md:flex-row space-y-4  md:space-y-0 md:space-x-10">
+                <li><a href="index1.html" class="text-cyan-300 text-lg hover:border-b-2 hover:border-cyan-300">Home</a>
+                </li>
+                <li><a href="#"
+                        class="text-white text-lg hover:text-cyan-300 hover:border-b-2 hover:border-cyan-300 hover:border-all-1s-ease">Services</a>
+                </li>
+                <li><a href="#"
+                        class="text-white text-lg hover:text-cyan-300 hover:border-b-2 hover:border-cyan-300 hover:border-all-1s-ease   ">About</a>
+                </li>
+                <li><a href="#"
+                        class="text-white text-lg hover:text-cyan-300 hover:border-b-2 hover:border-cyan-300 hover:border-all-1s-ease">Pricing</a>
+                </li>
+                <li><a href="#"
+                        class="text-white text-lg hover:text-cyan-300 hover:border-b-2 hover:border-cyan-300 hover:border-all-1s-ease">Blog</a>
+                </li>
+            </ul>
+
+            <button
+                class="mt-6 bg-gradient-to-r from-red-500 to-blue-500 text-black px-4 py-2 rounded-lg hover:from-cyan-500 hover:to-cyan-600 flex items-center gap-2 md:mt-0">
+                Get Consultation
+            </button>
+
+        </div>
+
+    </nav>
+    <div class="border-b-2 bg-white "></div>
+    </header>
+
+     <div class=" bg-black/90  h-auto">
+        <div class=" flex flex-col items-center justify-center text-center py-20 ">
+            <p
+                class="text-gray-400 sm:text-sm md:text-sm lg:text-md xl:text-md 2xl:text-md border-2 border-gray-400 rounded-lg p-1 inlin-block px-3 ">
+                ⚡Our Services</p>
+            <h1
+                class="bg-gradient-to-r from-red-500 to-blue-500 text-transparent bg-clip-text text-3xl md:text-4xl lg:text-5xl font-bold">
+                Enterprise Solutions</h1>
+            <p class="text-gray-400 text-lg mt-4  px-5  ">Comprehensive software solutions tailored to your business
+                needs </p>
+        </div>        
+</div>
+<!-- 
+    <div class=" h-auto w-full bg-black space-y-10 px-20 py-20 ">
+
+        <div class="h-[20vh] border-2 rounded-2xl  group cursor-pointer rounded-2xl border border-slate-700/50 bg-black p-6 
+              transition-all duration-300 hover:-translate-y-1 
+              hover:border-cyan-400/50 hover:bg-[#112240]">
+                <span class=" text-white  ">&lt;/&gt;</span>
+        </div>
+        <div class="h-[20vh] border-2 rounded-2xl  group cursor-pointer rounded-2xl border border-slate-700/50 bg-black p-6 
+              transition-all duration-300 hover:-translate-y-1 
+              hover:border-cyan-400/50 hover:bg-[#112240]">
+                <span class=" text-white  ">    </span>
+        </div>
+        <div class="h-[20vh] border-2 rounded-2xl  group cursor-pointer rounded-2xl border border-slate-700/50 bg-black p-6 
+              transition-all duration-300 hover:-translate-y-1 
+              hover:border-cyan-400/50 hover:bg-[#112240]">
+                <span class=" text-white  "></span>
+        </div>
+        <div class="h-[20vh] border-2 rounded-2xl  group cursor-pointer rounded-2xl border border-slate-700/50 bg-black p-6 
+              transition-all duration-300 hover:-translate-y-1 
+              hover:border-cyan-400/50 hover:bg-[#112240]">
+               <span class="text-white"></span>
+        </div>
+        
+    </div> -->
+ <div class="grid  gap-10 px-6 mt-32 bg-black/90">
+            <div
+                class="border-2 bg-black border-gray-600 hover:border-cyan-400  rounded-lg w-full p-10 gap-4 flex justify-between space-x-5">
+                
+                <span class="flex justify-between">
+                    <div class="border-2 border-white rounded-2xl border-none bg-[#112240]">
+                    <svg fill="#00FFFF" width="80px" height="80px" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg" class="flex mr-auto">
+                        <path
+                            d="M9.71,6.29a1,1,0,0,0-1.42,0l-5,5a1,1,0,0,0,0,1.42l5,5a1,1,0,0,0,1.42,0,1,1,0,0,0,0-1.42L5.41,12l4.3-4.29A1,1,0,0,0,9.71,6.29Zm11,5-5-5a1,1,0,0,0-1.42,1.42L18.59,12l-4.3,4.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l5-5A1,1,0,0,0,20.71,11.29Z">
+                    </svg> 
+                </div>
+                    <div class="text-white text-2xl font-bold pl-10"> Custom Software Development
+                        <div>
+                            <p class="text-sm font-300 text-gray-400">Tailored Software Solutions designed specially for your business needs</p>
+                       
+                    </div>
+         </div>
+                        <div class="flex pl-[35vw]" >   <svg viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg" class="h-16 w-16"><g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M18.2929 15.2893C18.6834 14.8988 18.6834 14.2656 18.2929 13.8751L13.4007 8.98766C12.6195 8.20726 11.3537 8.20757 10.5729 8.98835L5.68257 13.8787C5.29205 14.2692 5.29205 14.9024 5.68257 15.2929C6.0731 15.6835 6.70626 15.6835 7.09679 15.2929L11.2824 11.1073C11.673 10.7168 12.3061 10.7168 12.6966 11.1073L16.8787 15.2893C17.2692 15.6798 17.9024 15.6798 18.2929 15.2893Z" fill="#FFF"></path> </g></svg></div>
+                </span>
+            
+            </div>
+            <div
+                class="border-2 bg-black/90 border-gray-600 hover:border-cyan-500 hover:transition-all duration-300 ease-in-out hover:bg-black/90 h-auto w-full p-10 rounded-lg gap-4 flex flex-col items-start justify-start">
+                <div
+                    class="border-2 border-gray-600 hover:scale-110 hover:transition hover:duration-1 hover:ease-in-out h-auto min-h-[5vh] w-full flex items-center justify-center  bg-[linear-gradient(to_right,#1F2A3A,#1E4D5F)] border-none rounded-2xl">
+                    <svg fill="#00FFFF" width="80px" height="80px" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg" class="flex mr-auto">
+                        <path
+                            d="M9.71,6.29a1,1,0,0,0-1.42,0l-5,5a1,1,0,0,0,0,1.42l5,5a1,1,0,0,0,1.42,0,1,1,0,0,0,0-1.42L5.41,12l4.3-4.29A1,1,0,0,0,9.71,6.29Zm11,5-5-5a1,1,0,0,0-1.42,1.42L18.59,12l-4.3,4.29a1,1,0,0,0,0,1.42,1,1,0,0,0,1.42,0l5-5A1,1,0,0,0,20.71,11.29Z">
+                    </svg>
+                </div>
+                <h1 class="text-cyan-500 text-2xl font-bold mb-4">Cloud Infrastructure</h1>
+                <p class="text-gray-400 text-lg">Modern, responsive websites and web applications built with
+                    cutting-edge technologies for optimal performance.</p>
+                <div>
+                    <a href="#" class="text-cyan-400 hover:text-cyan-600 text-xl">Learn More &rarr;</a>
+                </div>
+            </div>
+            <div
+                class="border-2 bg-black/90 border-gray-600 hover:border-cyan-400 hover:transition hover:bg-black/90 h-auto min-h-[5vh] w-full p-10 rounded-lg gap-4 flex flex-col items-start justify-start">
+                <div
+                    class="border-2 border-gray-600 hover:scale-110 hover:transition hover:duration-1 hover:ease-in-out h-auto min-h-[5vh] w-full  bg-[linear-gradient(to_right,#1F2A3A,#1E4D5F)] border-none rounded-2xl  ">
+                        <svg width="80px" height="80px" viewBox="0 0 24 24" fill="#00FFFF"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path d="M6 5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V5zm10 0H8v14h8V5z"
+                            fill="#00FFFF" />
+                        <path d="M13 17a1 1 0 1 1-2 0 1 1 0 0 1 2 0z" fill="#00FFFF" />
+                    </svg>
+                </div>
+                <h1 class="text-cyan-500 text-2xl font-bold mb-4">AI/ML Solutions</h1>
+                <p class="text-gray-400 text-lg">Native and cross-platform mobile applications that deliver exceptional
+                    user experiences on iOS and Android.</p>
+                <div>
+                    <a href="#" class="text-cyan-400 hover:text-cyan-600 text-xl">Learn More &rarr;</a>
+                </div>
+            </div>
+            <div
+                class="border-2 bg-black/90 border-gray-600 hover:border-cyan-400 hover:transition hover:bg-black/90 h-auto min-h-[5vh] w-full p-10 rounded-lg gap-4 flex flex-col items-start justify-start">
+                <div
+                    class="border-2 border-gray-600 hover:scale-110 hover:transition hover:duration-1 hover:ease-in-out h-auto min-h-[5vh] w-full flex items-center justify-center bg-[linear-gradient(to_right,#1F2A3A,#1E4D5F)] rounded-2xl border-none ">
+                        <svg width="80px" height="80px" viewBox="0 0 64 64" fill="#00ffff"
+                        xmlns="http://www.w3.org/2000/svg" stroke="#2acfe5" class="mr-auto flex">
+                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
+                        <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
+                        <g id="SVGRepo_iconCarrier">
+                            <path
+                                d="M43.236 35.665C42.786 39.407 44.612 41.425 46.656 45.952C48.611 50.233 44.656 53.127 44.256 53.409C44.2418 53.4158 44.2287 53.4245 44.217 53.435C40.7494 55.2786 36.8812 56.2403 32.954 56.235C26.5872 56.2348 20.4812 53.7055 15.9791 49.2036C11.477 44.7017 8.94754 38.5958 8.94701 32.229C8.94939 25.8649 11.4794 19.7622 15.9807 15.2632C20.4819 10.7642 26.5858 8.23724 32.95 8.23804C37.2485 8.23682 41.4685 9.3901 45.1689 11.5774C48.8694 13.7646 51.9145 16.9056 53.986 20.672V20.681C56.84 30.303 43.673 31.923 43.236 35.665Z"
+                                stroke="#000000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path
+                                d="M53.986 20.672V20.681C56.84 30.299 43.673 31.919 43.236 35.661C42.799 39.403 44.612 41.421 46.656 45.948C48.611 50.229 44.656 53.122 44.256 53.405C44.2418 53.4117 44.2287 53.4205 44.217 53.431"
+                                stroke="#000000" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path
+                                d="M32.944 26.4841C35.4486 26.4841 37.479 24.4537 37.479 21.9491C37.479 19.4445 35.4486 17.4141 32.944 17.4141C30.4394 17.4141 28.409 19.4445 28.409 21.9491C28.409 24.4537 30.4394 26.4841 32.944 26.4841Z"
+                                stroke="#426AB2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path
+                                d="M22.657 34.885C24.1206 34.885 25.307 33.6985 25.307 32.235C25.307 30.7714 24.1206 29.585 22.657 29.585C21.1934 29.585 20.007 30.7714 20.007 32.235C20.007 33.6985 21.1934 34.885 22.657 34.885Z"
+                                stroke="#426AB2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <path
+                                d="M26.428 44.065C27.2802 44.065 27.971 43.3742 27.971 42.522C27.971 41.6698 27.2802 40.979 26.428 40.979C25.5758 40.979 24.885 41.6698 24.885 42.522C24.885 43.3742 25.5758 44.065 26.428 44.065Z"
+                                stroke="#426AB2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </g>
+                    </svg>
+                </div>
+
+                <h1 class="text-cyan-500 text-2xl font-bold mb-4">Mobile App Development</h1>
+                <p class="text-gray-400 text-lg">User-centered design solutions that create intuitive, engaging, and
+                    beautiful digital experiences.</p>
+                <div>
+                    <a href="#" class="text-cyan-400 hover:text-cyan-600 text-xl">Learn More &rarr;</a>
+                </div>
+            </div>
+      
+
+        <div class="flex justify-center items-center mt-20 ">
+            <button
+                class="bg-gradient-to-r from-red-500  to-blue-500 hover:from-cyan-600 hover:to-blue-600 text-white text-lg py-4 px-4 rounded-lg hover:scale-105 transition-all duration-300 ease-in-out mb-10">
+                See More Services &rarr;
+            </button>
+        </div>
+    </div>
+
+</body>
+</html>

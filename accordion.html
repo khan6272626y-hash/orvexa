@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    :root {
+  --bg-dark: #0a192f;
+  --card-bg: #112240;
+  --text-blue: #64ffda;
+  --text-main: #ccd6f6;
+  --accent-gradient: linear-gradient(90deg, #4facfe 0%, #00f2fe 100%);
+}
+
+body { background-color: var(--bg-dark); font-family: sans-serif; color: var(--text-main); }
+
+.service-card {
+  background-color: var(--card-bg);
+  max-width: 800px;
+  margin: 50px auto;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #233554;
+}
+
+.card-header {
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 20px;
+}
+
+.icon-box {
+  background: #1d2d50;
+  padding: 15px;
+  border-radius: 10px;
+  color: var(--text-blue);
+}
+
+.card-content {
+  padding: 0 20px 20px 20px;
+  display: none; /* Hidden by default */
+}
+
+/* The Grid for the features */
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.btn-get-started {
+  background: var(--accent-gradient);
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+</style>
+<body>
+    <div class="service-card">
+  <div class="card-header" onclick="toggleAccordion()">
+    <div class="icon-box">
+      <span class="code-icon">&lt;/&gt;</span>
+    </div>
+    <div class="header-text">
+      <h2>Custom Software Development</h2>
+      <p>Tailored software solutions designed specifically for your business needs.</p>
+    </div>
+    <div class="arrow" id="arrow-icon">▼</div>
+  </div>
+
+  <div class="card-content" id="content">
+    <p class="description">
+      We build custom software from the ground up, perfectly aligned with your business processes and objectives...
+    </p>
+    <div class="features-grid">
+      <div class="feature">✔️ Requirements Analysis & Planning</div>
+      <div class="feature">✔️ Custom Application Development</div>
+      <div class="feature">✔️ System Integration & Migration</div>
+      <div class="feature">✔️ Quality Assurance & Testing</div>
+      <div class="feature">✔️ Deployment & Training</div>
+      <div class="feature">✔️ Post-launch Support</div>
+    </div>
+    <button class="btn-get-started">Get Started →</button>
+  </div>
+</div>
+</body>
+<script>
+    function toggleAccordion() {
+  const content = document.getElementById("content");
+  const arrow = document.getElementById("arrow-icon");
+
+  // Check if content is currently visible
+  if (content.style.display === "block") {
+    content.style.display = "none";
+    arrow.style.transform = "rotate(0deg)";
+    arrow.style.transition = "ease"
+  } else {
+    content.style.display = "block";
+    arrow.style.transform = "rotate(180deg)";
+  }
+}
+</script>
+</html>
